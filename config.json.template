@@ -1,0 +1,12 @@
+{
+  "_comment": "配置文件模板 - 请复制为 config.json 并填写您的API信息",
+  "api": {
+    "base_url": "https://api.longcat.chat/anthropic",
+    "api_key": "",
+    "model": "LongCat-Flash-Thinking-2601"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000
+  }
+}
